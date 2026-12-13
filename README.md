@@ -5,7 +5,7 @@
 - **Oficina:** [caracore-ru](https://github.com/chmulato/caracore-ru) (código-fonte e desenvolvimento)
 - **Loja (site público):** [ru.caracore.com.br](https://ru.caracore.com.br/)
 - **Linha Educativa (RU Soberano):** Gratuito (sala RETRO) · R$ 29,90 (simulador completo) · Lançamento: 18 de junho de 2027
-- **Linha Industrial (BioReator 4.0):** Garagem **1.0.0** Community · Windows x64 · JDK 25 · EXE e MSI na oficina, sem arquivo nesta loja
+- **Linha Industrial (BioReator 4.0):** Garagem **Community 1.1.1** · Windows x64 · JDK 25 · EXE e MSI na oficina, sem arquivo nesta loja
 
 ## O que encontramos nesta loja
 
@@ -14,7 +14,7 @@ Dois pilares complementares de engenharia:
 | Produto | O que é | Formato | Status |
 |---|---|---|---|
 | **RU Soberano (Didático)** | Estudo do Balanço de Massa do Prof. Soccol (UFPR 1991), visor HP48SX, console DOS, 5 Atos (F1–F5) e Memorial RU. | Executável Windows (Free / R$ 29,90) | Pronto na garagem (18/06/2027) |
-| **BioReator 4.0** | Estação desktop de bioinsumos. Community: *Bradyrhizobium japonicum* em batelada, histórico e CSV. Premium sem preço e sem PIX. | Community 1.0.0: MSI e ZIP na release `bioreator-1.0.0`. O EXE fica dentro do ZIP. | Community publicada · Premium em 18/06/2027 |
+| **BioReator 4.0** | Estação desktop de bioinsumos. Community: *Bradyrhizobium japonicum* em batelada, histórico e CSV. Premium sem preço e sem PIX. | Community 1.1.1: MSI e ZIP na release `bioreator-1.1.1`. O EXE fica dentro do ZIP. | Community publicada · Premium em 18/06/2027 |
 
 ## Conteúdo desta loja
 
