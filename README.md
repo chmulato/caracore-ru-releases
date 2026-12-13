@@ -5,7 +5,7 @@
 - **Oficina:** [caracore-ru](https://github.com/chmulato/caracore-ru) (código-fonte e desenvolvimento)
 - **Loja (site público):** [ru.caracore.com.br](https://ru.caracore.com.br/)
 - **Linha Educativa (RU Soberano):** Gratuito (sala RETRO) · R$ 29,90 (simulador completo) · Lançamento: 18 de junho de 2027
-- **Linha Industrial (BioReator 4.0):** Garagem **Community 1.1.1** · Windows x64 · JDK 25 · EXE e MSI na oficina, sem arquivo nesta loja
+- **Linha Industrial (BioReator 4.0):** Garagem **Community 1.1.1** · Windows x64 · JDK 25 · MSI e ZIP publicados na release; EXE dentro do ZIP
 
 ## O que encontramos nesta loja
 
@@ -19,12 +19,12 @@ Dois pilares complementares de engenharia:
 ## Conteúdo desta loja
 
 - **Vitrine:** RU Soberano — Engenharia Química e a história do RU; segmentação (Veterano, Acadêmico, Ingressante Soberano); download, licença e canal de feedback
-- **Releases:** quando publicados, executável Windows (**Soberania_RU_v1.0_CaraCore.exe**) na aba [Releases](https://github.com/chmulato/caracore-ru-releases/releases)
+- **Releases:** BioReator 4.0 Community 1.1.1 (MSI, ZIP e SHA-256) e, quando publicado, executável Windows do RU (**Soberania_RU_v1.0_CaraCore.exe**) na aba [Releases](https://github.com/chmulato/caracore-ru-releases/releases)
 - **Documentação:** manual técnico (PFD, calibração), licença de uso (um executável, dois modos; license.key para simulador completo), Manifesto do RU 1991
 
 ## Páginas (GitHub Pages)
 
-A pasta `docs/` é a raiz do site da loja (GitHub Pages → Source: branch main / docs):
+A pasta `docs/` é a raiz do site da loja (GitHub Pages → Source: master / docs):
 
 | Página | Descrição |
 |--------|-----------|
