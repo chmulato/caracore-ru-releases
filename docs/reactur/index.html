@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>BioReator 4.0 - Reactur (casca web)</title>
+    <title>BioReator 4.0 - Reactur</title>
     <!-- Os rotulos visiveis (titulo, subtitulo, nota de acesso) moram no nucleo travado
          ts/src/ui/identity.ts e sao pinados por teste, entao o posicionamento entra por
          metadado: e aqui que navegador, buscador e o proprio instalador do PWA leem. -->
@@ -21,6 +21,9 @@
     <link rel="stylesheet" crossorigin href="/reactur/assets/index-BBpzxYws.css">
   <link rel="manifest" href="/reactur/manifest.webmanifest"><script id="vite-plugin-pwa:register-sw" src="/reactur/registerSW.js"></script></head>
   <body>
+    <noscript>
+      <p style="margin:0;padding:12px 16px;background:#7c4a12;color:#fff6e8;font-family:system-ui,sans-serif;font-size:0.95rem;line-height:1.5;">Este simulador precisa de JavaScript no navegador: sem ele a tela fica presa em 'carregando...' e os painéis não são montados. O BioReator 4.0 pode ser lido em <a href="../index.html" style="color:#fff6e8;">ru.caracore.com.br</a>, e o instalador legado pode ser pego na <a href="https://download.caracore.com.br/download.html#bioreator40" rel="noopener" style="color:#fff6e8;">Central de Downloads</a>.</p>
+    </noscript>
     <header class="topbar">
       <div id="brand-logo" class="brand-logo"></div>
       <div class="brand-text">
