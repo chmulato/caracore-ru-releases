@@ -29,3 +29,8 @@
 :where(button, input, select, textarea, .btn) {
   font-family: var(--cc-font-body);
 }
+
+:where(pre) {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
