@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>BioReator 4.0 - Reactur (casca web)</title>
+    <!-- Os rotulos visiveis (titulo, subtitulo, nota de acesso) moram no nucleo travado
+         ts/src/ui/identity.ts e sao pinados por teste, entao o posicionamento entra por
+         metadado: e aqui que navegador, buscador e o proprio instalador do PWA leem. -->
+    <meta name="author" content="Caracol Lab Escola e Aprendizado" />
+    <meta name="description" content="BioReator 4.0 (Reactur 4.0): simulador de bioinsumos agricolas e fermentacao industrial, offline-first, produto da Caracol Lab Escola e Aprendizado (caracol.caracore.com.br). Suporte: Cara Core Informatica - WhatsApp +55 41 9 9909-7797 e Telegram @chmulato." />
+    <!-- Sem este link o navegador pede /favicon.ico, que nao existe no bundle e
+         aparece como falha de rede na prova offline (registrado na Etapa 5).
+         O icone declarado e o mesmo caracol de contorno branco do manifest. -->
+    <link rel="icon" type="image/svg+xml" href="/reactur/icon-snail.svg" />
+    <!-- iOS nao le o manifest nem o favicon SVG: o icone da Tela de Inicio e o PNG de 180
+         abaixo, e o theme-color segura a cor do sistema na janela instalada. -->
+    <meta name="theme-color" content="#0d1117" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/reactur/apple-touch-icon-180.png" />
+    <script type="module" crossorigin src="/reactur/assets/index-BTR1Pf8D.js"></script>
+    <link rel="stylesheet" crossorigin href="/reactur/assets/index-BBpzxYws.css">
+  <link rel="manifest" href="/reactur/manifest.webmanifest"><script id="vite-plugin-pwa:register-sw" src="/reactur/registerSW.js"></script></head>
+  <body>
+    <header class="topbar">
+      <div id="brand-logo" class="brand-logo"></div>
+      <div class="brand-text">
+        <h1 id="app-title"></h1>
+        <p id="app-subtitle" class="subtitle"></p>
+        <p id="scale-hint" class="hint"></p>
+      </div>
+      <div id="shimmer" class="shimmer" aria-hidden="true"></div>
+    </header>
+    <p id="free-note" class="free-note"></p>
+    <main id="app">
+      <section class="panel" id="panel-setpoint">
+        <h2>Setpoint</h2>
+        <div id="setpoint-profile" class="field-row"></div>
+        <div id="setpoint-mode" class="field-row"></div>
+        <div id="setpoint-fields" class="field-grid"></div>
+        <div id="setpoint-estimate" class="estimate"></div>
+        <div class="actions">
+          <button id="btn-start" class="btn primary" type="button">Iniciar batelada</button>
+          <button id="btn-stop" class="btn" type="button">Parar</button>
+        </div>
+      </section>
+      <section class="panel" id="panel-cost">
+        <h2>Custos</h2>
+        <div id="cost-fields" class="field-grid"></div>
+        <p id="cost-hint" class="hint"></p>
+        <div id="cost-summary" class="summary"></div>
+        <div class="actions">
+          <button id="btn-lot" class="btn primary" type="button">Registrar lote</button>
+          <button id="btn-csv" class="btn" type="button">Exportar CSV</button>
+          <button id="btn-pdf" class="btn" type="button">Exportar PDF</button>
+        </div>
+      </section>
+      <section class="panel" id="panel-vessel">
+        <h2>Reator</h2>
+        <div id="vessel" class="vessel-host"></div>
+        <ul id="alerts" class="alerts"></ul>
+      </section>
+      <section class="panel" id="panel-telemetry">
+        <h2>Telemetria</h2>
+        <div id="readouts" class="readouts"></div>
+        <div id="growth-chart" class="chart-host"></div>
+        <div id="oxygen-chart" class="chart-host"></div>
+      </section>
+      <section class="panel" id="panel-history">
+        <h2>Historico</h2>
+        <div id="history-summary" class="hint"></div>
+        <ul id="history" class="history"></ul>
+      </section>
+    </main>
+    <footer id="status-bar" class="status-bar">carregando...</footer>
+  </body>
+</html>
