@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Download — BioReator 4.0 | Caracol Lab Escola e Aprendizado</title>
-    <meta name="description" content="BioReator 4.0 Community 1.1.1 Windows release files, system requirements, SmartScreen guidance and SHA-256 checksums.">
+    <meta name="description" content="BioReator 4.0 Community 1.1.2 Windows release files, system requirements, SmartScreen guidance and SHA-256 checksums.">
     <link rel="icon" href="favicon.ico" type="image/x-icon">
     <link rel="stylesheet" href="assets/css/ru.css">
     <link rel="stylesheet" href="assets/css/bioreator-improvements.css?v=1.1.2-mobile">
@@ -35,23 +35,23 @@
         <header class="cc-natal cc-natal--escuro">
             <h1>Download — BioReator 4.0</h1>
             <p class="cc-natal-selo-linha"><span class="cc-natal-selo">Natal 2026</span></p>
-            <p class="subtitle">Community 1.1.1 for Windows x64. Build artifacts were generated on October 13, 2026, and the official release is published on GitHub. The application interface is in Portuguese.</p>
+            <p class="subtitle">Community 1.1.2 for Windows x64. The official release bioreator-1.1.2 was published on December 17, 2026 on GitHub; the release bioreator-1.1.1 of October 13, 2026 remains published. The application interface is in Portuguese.</p>
         </header>
 
         <main class="bio-content">
             <section>
                 <h2>Files</h2>
-                <p><a href="https://download.caracore.com.br/download.html#bioreator40">Download the MSI installer</a> or <a href="https://download.caracore.com.br/download.html#bioreator40">the portable ZIP</a>. The executable is inside the ZIP with the bundled runtime. Both files are available from the official download center.</p>
-                <p>MSI: 72,675,328 bytes · SHA-256 <code>6eb0dd01006304d78c74f185345711bc8d4e135b03443d2ab583379338b04b21</code>.</p>
-                <p>ZIP: 73,592,557 bytes · SHA-256 <code>b36d18a0fae828f359db3c2a6509ad519849e560487d0ebbfaa3c3c85e09e1d7</code>.</p>
-                <p>Launcher inside the ZIP: <code>BioReator40.exe</code>, 524,800 bytes · SHA-256 <code>88eb22c17b547ded71aed275021bfbbd4121b171cbaba4373dfdca96c11a609a</code>.</p>
-                <p><a href="assets/data/SHA256SUMS-1.1.1.txt" download>Download SHA256SUMS.txt for 1.1.1</a>.</p>
+                <p><a href="https://github.com/chmulato/caracore-ru-releases/releases/download/bioreator-1.1.2/BioReator40-1.1.2.msi">Download the MSI installer</a> or <a href="https://github.com/chmulato/caracore-ru-releases/releases/download/bioreator-1.1.2/BioReator40-1.1.2-windows-x64.zip">the portable ZIP</a>. The executable is inside the ZIP with the bundled runtime. The download center still lists release 1.1.1.</p>
+                <p>MSI: 72,728,576 bytes · SHA-256 <code>6a00a856f766f716d7505813cc1b5e35bb452113c8c582d863ba9600b1ad42d8</code>.</p>
+                <p>ZIP: 73,648,224 bytes · SHA-256 <code>9ca24c2a7f22dc7dfe7111d1b004df6a23e6ff8fa76d51591484024427dbd346</code>.</p>
+                <p>Launcher inside the ZIP: <code>BioReator40.exe</code> · SHA-256 <code>a0f40ae2390627ae68d1664df389a4afb8c2159f99e679785cc9648e0e0f81a7</code>. Its size is not published separately.</p>
+                <p><a href="assets/data/SHA256SUMS-1.1.2.txt" download>Download SHA256SUMS.txt for 1.1.2</a>.</p>
             </section>
 
             <section>
-                <h2>Version 1.1.1 notes</h2>
-                <p>The workshop measurement recorded a 3,832 ms window-ready time and 190.2 MB idle working set. Both are above (worse than) internal targets of 2,500 ms and 120 MB; they are measurements on that machine, not universal system requirements.</p>
-                <p>Version 1.1.1 calculates P/V using working liquid volume and records viable/total biomass, automatic end criteria and <code>end_reason</code>. Standard-load kLa is 131.0455 h⁻¹. See the <a href="fundamentos-bioprocesso.html#previa-1-1">Portuguese model notes</a>, <a href="manual-tecnico.html#criterios-fim">end criteria</a> and <a href="exemplo-bioreator.html#previa-1-1">sample trajectory</a>.</p>
+                <h2>Version 1.1.2 notes</h2>
+                <p>The packaged measurement on the same instrument as previous versions recorded a 2,698 ms window-ready time and 188.9 MB idle working set, and the packaged self-check exits 0 in 2,416 ms. The plan targets of 2,500 ms and 120 MB are still not met; these are measurements on that machine, not universal system requirements.</p>
+                <p>Version 1.1.2 is a patch with no new calculation feature: it keeps the 1.1.1 kinetics (kLa from working liquid volume, standard-load kLa about 131 h⁻¹, MAX_TIME and STALLED stop criteria, end on dissolved-oxygen rise, and viable/total biomass in the panel and CSV) and records the version in the title, the CSV and SQLite. The package carries 168 entries against 124 in 1.1.1, removing none. See the <a href="fundamentos-bioprocesso.html#previa-1-1">Portuguese model notes</a>, <a href="manual-tecnico.html#criterios-fim">end criteria</a> and <a href="exemplo-bioreator.html#previa-1-1">sample trajectory</a>.</p>
             </section>
 
             <section>
@@ -67,8 +67,8 @@
                 <h2>Windows SmartScreen</h2>
                 <p>The release is not code-signed, so Windows may show “Windows protected your PC” or an unknown-publisher warning. Keep SmartScreen enabled.</p>
                 <ol>
-                    <li>Download only from the official download center or the official GitHub release page.</li>
-                    <li>Check that the file size and SHA-256 match the values listed in the <a href="https://download.caracore.com.br/download.html#bioreator40">official download center</a>.</li>
+                    <li>Download only from the official GitHub release page for release 1.1.2 or from the links on this page.</li>
+                    <li>Check that the file size and SHA-256 match the values listed above and in <a href="assets/data/SHA256SUMS-1.1.2.txt" download>SHA256SUMS.txt</a> for release 1.1.2.</li>
                     <li>If SmartScreen blocks the verified installer, select <strong>More info</strong>, confirm the displayed file name, then select <strong>Run anyway</strong>. If that option is absent or the publisher/file name differs, cancel and contact support.</li>
                 </ol>
             </section>
