@@ -4,11 +4,11 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>BioReator 4.0 — Acompanhe uma fermentação no seu computador | Caracol Lab Escola e Aprendizado</title>
-    <meta name="description" content="BioReator 4.0 Community 1.1.1 para Windows: batelada simulada com biomassa viável/total, substrato, oxigênio e histórico local.">
+    <meta name="description" content="BioReator 4.0: casca web Reactur 1.1.2 no navegador e Community 1.1.2 para Windows. Batelada simulada com biomassa viável/total, substrato, oxigênio e histórico local.">
     <link rel="icon" href="favicon.ico" type="image/x-icon">
     <link rel="stylesheet" href="assets/css/fonts.css">
     <link rel="stylesheet" href="assets/css/ru.css">
-    <link rel="stylesheet" href="assets/css/bioreator-improvements.css?v=1.1.1-mobile">
+    <link rel="stylesheet" href="assets/css/bioreator-improvements.css?v=1.1.2-mobile">
     <link rel="stylesheet" href="assets/css/caracore-core-typography.css">
     <link rel="stylesheet" href="assets/css/caracore-institutional-components.css?v=1.1.2">
 <link rel="stylesheet" href="assets/css/caracore-institutional-theme.css">
@@ -44,16 +44,16 @@
             <p class="tagline">Você conduz a batelada e vê biomassa, substrato e oxigênio mudarem ao longo das horas.</p>
         </header>
 
-        <section class="store-offer" aria-label="Baixar a Community">
+        <section class="store-offer" aria-label="Abrir o BioReator no navegador">
+            <p class="store-kicker">BioReator 4.0 · casca web Reactur · 100% gratuito</p>
             <div class="store-cta">
-                <a class="cta-btn cta-btn-primary" href="https://download.caracore.com.br/download.html#bioreator40">Baixar instalador (.MSI)</a>
-                <a class="cta-btn cta-btn-secondary" href="https://download.caracore.com.br/download.html#bioreator40">Baixar pasta portátil (.ZIP)</a>
+                <a class="cta-btn cta-btn-primary" href="https://ru.caracore.com.br/reactur/">Abrir o simulador no navegador</a>
             </div>
-            <p class="store-next">A release 1.1.1 está publicada. Consulte os arquivos, hashes e requisitos na <a href="https://download.caracore.com.br/download.html#bioreator40">página de download</a>.</p>
+            <p class="store-next">Roda no navegador do celular, do tablet e do computador, sem instalador, e funciona offline depois do primeiro carregamento. O instalador desktop legado em JavaFX (Community 1.1.2) segue publicado, com arquivos, hashes e requisitos em <a href="download.html#arquivos">Download</a> e citação discreta no <a href="#legado-desktop">rodapé</a>.</p>
         </section>
 
         <section class="hero-cta" aria-labelledby="o-que-encontra">
-            <span class="launch-badge">Community 1.1.1</span>
+            <span class="launch-badge">Community 1.1.2</span>
             <p class="hero-label" id="o-que-encontra">O que você encontra</p>
             <ul class="offer-list">
                 <li>Uma batelada que você conduz do início ao fim</li>
@@ -64,15 +64,15 @@
             </ul>
         </section>
 
-        <section class="methodology" id="previa-1-1">
+        <section class="methodology" id="previa-1-2">
             <div class="card card-differential">
-                <h2>Novidades da versão 1.1.1</h2>
-                <p>A 1.1.1 calcula P/V com volume líquido e atualiza o kLa da carga padrão para 131,0455 h⁻¹. O painel e o CSV distinguem X viável e total; o primeiro dos critérios de término atingido fica registrado no campo <code>end_reason</code>.</p>
-                <p>Os artefatos foram gerados em 13/10/2026 e estão disponíveis na release oficial. Consulte a <a href="https://download.caracore.com.br/download.html#bioreator40">página de download</a> para os hashes e requisitos.</p>
+                <h2>Novidades da versão 1.1.2</h2>
+                <p>A 1.1.2 é um patch sem funcionalidade nova no cálculo: mantém a cinética da 1.1.1 (P/V com volume líquido, kLa padrão ~131 h⁻¹, critérios de parada MAX_TIME e STALLED, fim por subida do OD e biomassa viável e total no painel e no CSV) e passa a registrar a versão no título, no CSV e no SQLite.</p>
+                <p>O pacote traz o conteúdo atual da oficina: 168 entradas contra 124 da 1.1.1, sem remover nenhuma; as classes do Bunker incluídas não são chamadas pela linha BioReator. Os artefatos foram publicados em 17/12/2026 na release oficial. Consulte os <a href="download.html#arquivos">arquivos, hashes e requisitos</a>.</p>
                 <p><a href="fundamentos-bioprocesso.html#previa-1-1">Parâmetros e equações</a> · <a href="exemplo-bioreator.html#previa-1-1">Curva e CSV didáticos</a></p>
                 <figure class="bio-figure">
                     <img src="assets/img/bioreator-community-1.1.1-painel.png" alt="Captura real do painel inicial do BioReator 4.0 Community 1.1.1, com kLa estimado em 131 por hora, setpoints padrão e campos de biomassa viável e total.">
-                    <figcaption>Painel inicial real da versão 1.1.1, capturado no pacote Windows.</figcaption>
+                    <figcaption>Painel inicial real da versão 1.1.1, capturado no pacote Windows. A 1.1.2 mantém a mesma cinética e a janela com moldura nativa.</figcaption>
                 </figure>
             </div>
         </section>
@@ -87,7 +87,7 @@
                     </a>
                     <figcaption>Fim da batelada de referência: S = 0,000985 g/L; o rótulo indica <code>SUBSTRATE_DEPLETED</code>. Captura feita após execução de 122,55 h simuladas.</figcaption>
                 </figure>
-                <p>O histórico é salvo localmente em SQLite, mas a interface desta versão não oferece uma tela de consulta/listagem de lotes; por isso não há captura de histórico visual. Consulte a <a href="referencia-bioreator.html#privacidade">localização e privacidade dos dados</a> e a amostra CSV da versão 1.1.1 em <a href="download.html#arquivos">Download</a>.</p>
+                <p>O histórico é salvo localmente em SQLite, mas a interface desta versão não oferece uma tela de consulta/listagem de lotes; por isso não há captura de histórico visual. Consulte a <a href="referencia-bioreator.html#privacidade">localização e privacidade dos dados</a> e a amostra CSV didática no <a href="exemplo-bioreator.html">exemplo de batelada</a>.</p>
             </div>
         </section>
 
@@ -111,14 +111,15 @@
             </div>
             <div class="card card-differential">
                 <h2>Diferenciais</h2>
-                <p>A Community 1.1.1 simula um organismo em batelada, com histórico local e CSV. Uma edição futura ainda não está publicada; escopo e condições comerciais não estão definidos. Os números da tela vêm do simulador.</p>
+                <p>A Community 1.1.2 simula um organismo em batelada, com histórico local e CSV. Uma edição futura ainda não está publicada; escopo e condições comerciais não estão definidos. Os números da tela vêm do simulador.</p>
             </div>
         </section>
 
         <section class="methodology" id="edicoes">
             <div class="card">
                 <h2>Edições</h2>
-                <p><strong>Community 1.1.1</strong> para Windows x64: artefatos gerados em 13/10/2026; release oficial publicada.</p>
+                <p><strong>Casca web Reactur 1.1.2</strong>: roda no navegador, é gratuita e funciona offline depois do primeiro carregamento. <a href="https://ru.caracore.com.br/reactur/">Abrir no navegador</a>.</p>
+                <p><strong>Community 1.1.2 (legado desktop)</strong> para Windows x64: artefatos publicados em 17/12/2026; release oficial no GitHub. <a href="download.html#arquivos">Arquivos e hashes</a>.</p>
                 <p><strong>Edição futura:</strong> ainda não publicada. Escopo e condições comerciais podem mudar.</p>
             </div>
         </section>
