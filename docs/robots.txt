@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Sitemap da frente RU Soberano - BioReator 4.0 (páginas públicas de conteúdo; stubs da wiki, template de entrega, playbook de vendas, relatório interno e casca JS ficam fora dele)
+Sitemap: https://ru.caracore.com.br/sitemap.xml
